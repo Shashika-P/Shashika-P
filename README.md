@@ -27,7 +27,7 @@ I'm a 3rd-year Software Engineering student at the **University of Westminster (
 
 - Enhancing expertise in **.NET** and **Angular** by contributing to live projects.  
 - Exploring **innovative solutions for excisting workflows**, **new technologies**, and **best practices** to write scalable, maintainable code.  
-- Solving **algorithmic challenges** to sharpen problem-solving skills.  
+- Solving real life problems by creating innovative software applications.  
 
 ---
 
