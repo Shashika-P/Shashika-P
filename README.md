@@ -1,47 +1,36 @@
-# Hello, I'm Shashika 👋  
+# Hi, I'm Shashika 👋
 
-🌟 **Aspiring Software Engineer | Lifelong Learner | Innovator**  
+**Software Engineer · Full-stack · Customer-facing · AI-first**
+Colombo, Sri Lanka
 
----
+I build software by starting with the people who use it. At work I lead the development of a board governance platform, working directly with chairpersons, directors and C-level executives. On my own I built and run **[ProSite](https://prosite.lk)**, a multi-tenant SaaS for Sri Lankan small businesses.
 
-## 🚀 About Me  
+> Customers once asked Henry Ford for a faster horse. I try to find out why they need to get there faster, then build that.
 
-I'm a 3rd-year Software Engineering student at the **University of Westminster (UK)** and currently working as an **Intern Software Engineer**. Passionate about coding, collaboration, and continuous improvement, I thrive on tackling challenges and building innovative solutions. My ultimate goal is to grow into a skilled developer who delivers impactful software while always striving to outdo who I was yesterday.  
+## What I'm building
 
----
+- **[ProSite](https://prosite.lk)**: one platform, six products for small businesses: premium websites, salon booking, car-sale dealer management, apartment management, restaurant booking with waiter ordering and a kitchen display, and event sites with guest photo sharing. Designed, built, deployed and run end to end.
+- **AI Viva Tool** (private): an AI oral-examination platform that verifies authorship through a viva, built to plug into Moodle and Blackboard. Phase 1 complete.
+- **[Align](https://github.com/Shashika-P/Align)**: an offline study-session app for Android, in Flutter.
 
-## 💻 Technical Skills  
+## At work (Sampath IT Solutions)
 
-- **Languages:**  
-  - C#, Python, Java, JavaScript (TypeScript - Angular), .NET  
-- **Frontend Development:**  
-  - Angular, HTML, CSS 
-- **Backend Development:**  
-  - ASP.NET Core, REST APIs, Entity Framework  
-- **Tools & Platforms:**  
-  - Git, GitHub, Visual Studio, VS Code, Postman, IntelliJ IDEA, PYCharm  
+- **EMMA**: board governance platform; role-based board dashboards, confidential data, GDPR and ISO 27001.
+- **Contract Management**: an internal system replacing Zoho Contracts, with automated workflows.
+- **PRIME LITE**: pawning report engine with print-ready PDFs.
+- **LEEDS**: legacy Angular to Next.js and .NET Core 10 migration with a secure BFF.
 
----
+## Tech I use
 
-## 🎯 Current Focus  
+**Languages:** TypeScript, C#, Python, SQL, Dart
+**Front end:** Angular, React, Next.js, Tailwind CSS, PWAs
+**Back end:** .NET Core Web API, Fastify, FastAPI, Dapper
+**Data:** MSSQL, PostgreSQL, SQLite
+**DevOps and security:** Docker, IIS, Cloudflare, SonarQube, OWASP ZAP, GDPR, ISO 27001, passkeys
+**AI:** Claude Code, Gemini API, RAG
 
-- Enhancing expertise in **.NET** and **Angular** by contributing to live projects.  
-- Exploring **innovative solutions for excisting workflows**, **new technologies**, and **best practices** to write scalable, maintainable code.  
-- Solving real life problems by creating innovative software applications.  
+## Get in touch
 
----
-
-## 📚 Fun Fact  
-
-I’m on a lifelong mission to **get better than who I was yesterday, last week, last month...**! Whether it’s coding, learning new technologies, or honing soft skills, I’m committed to growth.  
-
----
-
-## 🌐 Connect with Me  
-
-- **LinkedIn:** [[LinkedIn Profile](https://www.linkedin.com/in/shashika-sellapperuma-b86335288/)]
-- **GitHub:** [[GitHub Profile]](https://github.com/Shashika-P)
-- **Email:** [[shashikasellapperuma@gmail.com]]
-
-Feel free to explore my projects, reach out for collaboration, or just say hello! 🚀  
-
+- 🌐 [shashikasellapperuma.prosite.lk](https://shashikasellapperuma.prosite.lk)
+- 💼 [LinkedIn](https://www.linkedin.com/in/shashika-sellapperuma-b86335288/)
+- ✉️ shashikasellapperuma@gmail.com
